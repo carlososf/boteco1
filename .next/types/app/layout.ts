@@ -1,4 +1,4 @@
-// File: C:\Users\acscc\Desktop\garoto de programa\boteco\src\app\layout.tsx
+// File: C:\Users\acscc\Desktop\garoto de programa\SITES RESTAURANTE\boteco\src\app\layout.tsx
 import * as entry from '../../../src/app/layout.js'
 import type { ResolvingMetadata, ResolvingViewport } from 'next/dist/lib/metadata/types/metadata-interface.js'
 

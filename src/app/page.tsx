@@ -243,7 +243,7 @@ function AgendaDaSemana() {
 function GaleriaRetratos() {
     const images = [
         {
-            src: "https://images.unsplash.com/photo-1574966739982-2b672d1e9262?auto=format&fit=crop&q=80",
+            src: "/porcoes.png",
             label: "Nossas Porções"
         },
         {
